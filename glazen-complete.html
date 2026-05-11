@@ -1,0 +1,1408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glazén — Glass & Ceramic Home Goods</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/glazen.css">
+</head>
+
+<body>
+
+  <!-- Loader -->
+  <div class="page-loader" id="loader">
+    <div class="loader-logo">Glaz<span>én</span></div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cur" id="cur"></div>
+  <div class="cur-r" id="curR"></div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="#" class="logo" data-page="home">Glaz<span>én</span></a>
+    <ul class="nav-links">
+      <li><a href="#" data-page="home" class="active">Home</a></li>
+      <li><a href="#" data-page="shop">Shop</a></li>
+      <li><a href="#" data-page="collections">Collections</a></li>
+      <li><a href="#" data-page="about">About</a></li>
+      <li><a href="#" data-page="contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-icon" id="cartBtn" title="Cart">
+        <svg viewBox="0 0 24 24">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button class="nav-icon" title="Wishlist">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Bag</h3>
+      <button class="cart-close" id="cartClose"><svg viewBox="0 0 24 24">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg></button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty">
+        <svg viewBox="0 0 24 24">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        <h4>Your bag is empty</h4>
+        <p>Add something beautiful to your home</p>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total"><span>Total</span><span id="cartTotal">£0.00</span></div>
+      <button class="checkout-btn"><span>Proceed to Checkout</span></button>
+      <button class="continue-btn" id="continueShopping">Continue Shopping</button>
+    </div>
+  </div>
+
+  <!-- PAGE WRAPPER -->
+  <div id="page-wrap">
+
+    <!-- ======= HOME ======= -->
+    <div class="page active" id="page-home">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-left">
+          <div class="hero-tag">New Arrivals 2025</div>
+          <h1>Where Light<br>Meets <em>Form</em><br>& Craft</h1>
+          <p>Handcrafted glass vases, ceramic plates, and artisan bowls — each piece breathes life into your living
+            space.</p>
+          <div class="btn-group">
+            <a href="#" class="btn-dark" data-page="shop"><span>Shop Collection</span></a>
+            <a href="#" class="btn-outline" data-page="collections">View Lookbook</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-visual">
+            <div class="glass-scene">
+              <svg class="gi gi-main" viewBox="0 0 170 250" fill="none">
+                <defs>
+                  <linearGradient id="h1g" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#7DB5B5" stop-opacity=".5" />
+                    <stop offset="50%" stop-color="#A8C5D4" stop-opacity=".85" />
+                    <stop offset="100%" stop-color="#D4E4DA" stop-opacity=".35" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M75 58 Q62 58 57 72 L44 185 Q39 218 55 238 Q75 258 85 258 Q95 258 115 238 Q131 218 126 185 L113 72 Q108 58 95 58Z"
+                  fill="url(#h1g)" stroke="#7DB5B5" stroke-width="1.2" />
+                <rect x="73" y="46" width="44" height="18" rx="7" fill="url(#h1g)" stroke="#7DB5B5" />
+                <path d="M62 85 Q56 120 57 165" stroke="white" stroke-width="10" stroke-opacity=".25"
+                  stroke-linecap="round" />
+                <line x1="93" y1="44" x2="78" y2="14" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="95" y1="44" x2="95" y2="10" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="97" y1="44" x2="112" y2="16" stroke="#8FAE99" stroke-width="1.5" />
+                <circle cx="78" cy="10" r="9" fill="#D4A0A0" opacity=".9" />
+                <circle cx="95" cy="6" r="8" fill="#C4A882" opacity=".9" />
+                <circle cx="112" cy="12" r="9" fill="#8FAE99" opacity=".9" />
+                <ellipse cx="72" cy="4" rx="7" ry="4" fill="#8FAE99" opacity=".6" transform="rotate(-30 72 4)" />
+                <ellipse cx="115" cy="8" rx="7" ry="4" fill="#8FAE99" opacity=".6" transform="rotate(20 115 8)" />
+              </svg>
+              <svg class="gi gi-sm" viewBox="0 0 75 115" fill="none">
+                <defs>
+                  <linearGradient id="h2g" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#C4A882" stop-opacity=".4" />
+                    <stop offset="50%" stop-color="#F5F0E8" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#C4A882" stop-opacity=".3" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M30 10 Q26 10 24 18 L18 78 Q16 94 23 104 Q31 112 37 112 Q43 112 51 104 Q58 94 56 78 L50 18 Q48 10 44 10Z"
+                  fill="url(#h2g)" stroke="#C4A882" stroke-width=".9" />
+                <rect x="28" y="4" width="20" height="10" rx="4" fill="url(#h2g)" stroke="#C4A882" stroke-width=".8" />
+                <circle cx="38" cy="-4" r="6" fill="#D4A0A0" opacity=".9" />
+                <line x1="38" y1="4" x2="38" y2="2" stroke="#8FAE99" stroke-width="1" />
+              </svg>
+              <svg class="gi gi-rnd" viewBox="0 0 96 80" fill="none">
+                <defs>
+                  <linearGradient id="h3g" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#D4E4DA" stop-opacity=".95" />
+                    <stop offset="100%" stop-color="#8FAE99" stop-opacity=".5" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="48" cy="42" rx="44" ry="34" fill="url(#h3g)" stroke="#8FAE99" stroke-width="1" />
+                <ellipse cx="48" cy="16" rx="38" ry="10" fill="none" stroke="#8FAE99" stroke-width=".5"
+                  stroke-dasharray="3,3" />
+                <ellipse cx="36" cy="30" rx="12" ry="6" fill="white" opacity=".28" transform="rotate(-20 36 30)" />
+                <ellipse cx="38" cy="40" rx="8" ry="5" fill="#C4A882" opacity=".6" />
+                <ellipse cx="54" cy="37" rx="6" ry="4" fill="#D4A0A0" opacity=".6" />
+              </svg>
+              <svg class="gi gi-cyl" viewBox="0 0 58 135" fill="none">
+                <defs>
+                  <linearGradient id="h4g" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#D4A0A0" stop-opacity=".3" />
+                    <stop offset="50%" stop-color="#FAF8F4" stop-opacity=".8" />
+                    <stop offset="100%" stop-color="#D4A0A0" stop-opacity=".2" />
+                  </linearGradient>
+                </defs>
+                <rect x="7" y="14" width="44" height="108" rx="4" fill="url(#h4g)" stroke="#D4A0A0" stroke-width=".8" />
+                <ellipse cx="29" cy="14" rx="22" ry="5" fill="url(#h4g)" stroke="#D4A0A0" stroke-width=".8" />
+                <ellipse cx="29" cy="122" rx="22" ry="5" fill="#D4A0A0" opacity=".3" />
+                <rect x="12" y="20" width="7" height="78" rx="4" fill="white" opacity=".28" />
+                <line x1="29" y1="13" x2="20" y2="-6" stroke="#8FAE99" stroke-width="1.2" />
+                <line x1="29" y1="13" x2="36" y2="-8" stroke="#8FAE99" stroke-width="1.2" />
+                <circle cx="20" cy="-9" r="5" fill="#D4A0A0" opacity=".9" />
+                <circle cx="36" cy="-11" r="5" fill="#8FAE99" opacity=".9" />
+              </svg>
+            </div>
+          </div>
+          <div class="scroll-hint">Scroll</div>
+        </div>
+      </section>
+
+      <!-- Marquee -->
+      <div class="marquee-bar">
+        <div class="marquee-track">
+          <span>Handcrafted Glass</span><span class="dot">◆</span><span>Artisan Ceramics</span><span
+            class="dot">◆</span><span>Flower Vases</span><span class="dot">◆</span><span>Dinner Plates</span><span
+            class="dot">◆</span><span>Crystal Bowls</span><span class="dot">◆</span><span>Home Collection</span><span
+            class="dot">◆</span><span>Glazén Studio</span><span class="dot">◆</span>
+          <span>Handcrafted Glass</span><span class="dot">◆</span><span>Artisan Ceramics</span><span
+            class="dot">◆</span><span>Flower Vases</span><span class="dot">◆</span><span>Dinner Plates</span><span
+            class="dot">◆</span><span>Crystal Bowls</span><span class="dot">◆</span><span>Home Collection</span><span
+            class="dot">◆</span><span>Glazén Studio</span><span class="dot">◆</span>
+        </div>
+      </div>
+
+      <!-- Categories -->
+      <section class="cat-section">
+        <div class="sec-head reveal">
+          <div>
+            <div class="sec-tag">Browse By</div>
+            <h2 class="sec-title">Shop by <em>Category</em></h2>
+          </div>
+          <a href="#" class="link-more" data-page="shop">All Products</a>
+        </div>
+        <div class="cat-grid">
+          <div class="cat-card reveal">
+            <div class="cat-bg" style="background:#D4E4DA;display:flex;align-items:center;justify-content:center">
+              <svg width="220" height="300" viewBox="0 0 220 300" fill="none">
+                <defs>
+                  <linearGradient id="cg1" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#7DB5B5" stop-opacity=".5" />
+                    <stop offset="55%" stop-color="#A8C5D4" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#D4E4DA" stop-opacity=".4" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M95 55 Q78 55 70 75 L52 210 Q44 252 66 275 Q90 298 110 298 Q130 298 154 275 Q176 252 168 210 L150 75 Q142 55 125 55Z"
+                  fill="url(#cg1)" stroke="#7DB5B5" stroke-width="1.5" />
+                <rect x="90" y="38" width="40" height="22" rx="9" fill="url(#cg1)" stroke="#7DB5B5" />
+                <path d="M76 95 Q69 140 70 190" stroke="white" stroke-width="12" stroke-opacity=".25"
+                  stroke-linecap="round" />
+                <ellipse cx="95" cy="165" rx="56" ry="12" fill="none" stroke="#7DB5B5" stroke-width=".6"
+                  stroke-dasharray="6,5" />
+                <line x1="108" y1="36" x2="88" y2="-5" stroke="#8FAE99" stroke-width="2" />
+                <line x1="110" y1="35" x2="110" y2="-8" stroke="#8FAE99" stroke-width="2" />
+                <line x1="112" y1="36" x2="132" y2="-3" stroke="#8FAE99" stroke-width="2" />
+                <circle cx="88" cy="-9" r="11" fill="#D4A0A0" opacity=".95" />
+                <circle cx="110" cy="-13" r="12" fill="#C4A882" opacity=".9" />
+                <circle cx="132" cy="-7" r="11" fill="#D4A0A0" opacity=".95" />
+              </svg>
+            </div>
+            <div class="cat-overlay">
+              <div class="cat-name">Vases</div>
+              <div class="cat-count">24 pieces</div>
+              <span class="cat-btn" data-page="shop">Explore →</span>
+            </div>
+          </div>
+          <div class="cat-card reveal reveal-d1">
+            <div class="cat-bg" style="background:#EDE8E0;display:flex;align-items:center;justify-content:center">
+              <svg width="240" height="200" viewBox="0 0 240 200" fill="none">
+                <defs>
+                  <linearGradient id="cg2" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F5F0E8" stop-opacity=".98" />
+                    <stop offset="100%" stop-color="#C4A882" stop-opacity=".6" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="120" cy="120" rx="96" ry="28" fill="url(#cg2)" stroke="#C4A882" stroke-width="1.3" />
+                <ellipse cx="120" cy="108" rx="96" ry="28" fill="url(#cg2)" stroke="#C4A882" stroke-width="1" />
+                <ellipse cx="120" cy="108" rx="72" ry="20" fill="none" stroke="#C4A882" stroke-width=".6"
+                  stroke-dasharray="5,4" />
+                <ellipse cx="120" cy="108" rx="40" ry="11" fill="#E8E0D0" stroke="#C4A882" stroke-width=".5" />
+                <ellipse cx="120" cy="138" rx="90" ry="25" fill="#E0D8CC" stroke="#C4A882" stroke-width=".9"
+                  opacity=".8" />
+                <ellipse cx="120" cy="155" rx="84" ry="23" fill="#D8D0C4" stroke="#C4A882" stroke-width=".7"
+                  opacity=".6" />
+                <ellipse cx="90" cy="94" rx="22" ry="9" fill="white" opacity=".22" transform="rotate(-14 90 94)" />
+              </svg>
+            </div>
+            <div class="cat-overlay">
+              <div class="cat-name">Plates</div>
+              <div class="cat-count">18 pieces</div>
+              <span class="cat-btn" data-page="shop">Explore →</span>
+            </div>
+          </div>
+          <div class="cat-card reveal reveal-d2">
+            <div class="cat-bg" style="background:#F0EBE5;display:flex;align-items:center;justify-content:center">
+              <svg width="200" height="280" viewBox="0 0 200 280" fill="none">
+                <defs>
+                  <linearGradient id="cg3" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#D4A0A0" stop-opacity=".35" />
+                    <stop offset="50%" stop-color="#FAF8F4" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#D4A0A0" stop-opacity=".25" />
+                  </linearGradient>
+                </defs>
+                <rect x="55" y="62" width="54" height="190" rx="5" fill="url(#cg3)" stroke="#D4A0A0"
+                  stroke-width="1.2" />
+                <ellipse cx="82" cy="62" rx="27" ry="7" fill="#FAF8F4" stroke="#D4A0A0" />
+                <ellipse cx="82" cy="252" rx="27" ry="7" fill="#D4A0A0" opacity=".35" />
+                <rect x="122" y="110" width="38" height="142" rx="4" fill="url(#cg3)" stroke="#D4A0A0" stroke-width=".9"
+                  opacity=".8" />
+                <ellipse cx="141" cy="110" rx="19" ry="5" fill="#FAF8F4" stroke="#D4A0A0" opacity=".8" />
+                <rect x="62" y="70" width="8" height="126" rx="4" fill="white" opacity=".3" />
+                <rect x="128" y="118" width="5" height="84" rx="3" fill="white" opacity=".3" />
+                <line x1="82" y1="60" x2="68" y2="28" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="82" y1="60" x2="94" y2="24" stroke="#8FAE99" stroke-width="1.5" />
+                <circle cx="68" cy="24" r="8" fill="#C4A882" opacity=".9" />
+                <circle cx="94" cy="20" r="9" fill="#D4A0A0" opacity=".9" />
+              </svg>
+            </div>
+            <div class="cat-overlay">
+              <div class="cat-name">Glassware</div>
+              <div class="cat-count">31 pieces</div>
+              <span class="cat-btn" data-page="shop">Explore →</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bestsellers -->
+      <section class="bestsellers">
+        <div class="reveal">
+          <div class="sec-tag">Most Loved</div>
+          <h2 class="sec-title">Bestselling <em>Pieces</em></h2>
+        </div>
+        <div class="prod-grid">
+          <div class="prod-card">
+            <div class="prod-img">
+              <svg viewBox="0 0 200 260" fill="none">
+                <rect width="200" height="260" fill="#F5F0E8" />
+                <defs>
+                  <linearGradient id="p1" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#A8C5D4" stop-opacity=".5" />
+                    <stop offset="50%" stop-color="#D4E4DA" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#7DB5B5" stop-opacity=".4" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M80 60 Q68 60 63 74 L48 182 Q42 218 58 240 Q78 258 100 258 Q122 258 142 240 Q158 218 152 182 L137 74 Q132 60 120 60Z"
+                  fill="url(#p1)" stroke="#7DB5B5" stroke-width="1.2" />
+                <rect x="78" y="48" width="44" height="18" rx="6" fill="url(#p1)" stroke="#7DB5B5" />
+                <path d="M70 80 Q63 115 64 158" stroke="white" stroke-width="8" stroke-opacity=".28"
+                  stroke-linecap="round" />
+                <line x1="98" y1="46" x2="82" y2="14" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="100" y1="46" x2="100" y2="10" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="102" y1="46" x2="118" y2="16" stroke="#8FAE99" stroke-width="1.5" />
+                <circle cx="82" cy="10" r="9" fill="#D4A0A0" />
+                <circle cx="100" cy="6" r="8" fill="#C4A882" />
+                <circle cx="118" cy="12" r="9" fill="#8FAE99" />
+              </svg>
+              <span class="prod-badge">New</span>
+              <div class="prod-action" data-id="1" data-name="Azure Bloom Vase" data-price="68">Add to Bag</div>
+            </div>
+            <div class="prod-name">Azure Bloom Vase</div>
+            <div class="prod-sub">Hand-blown glass · 28cm</div>
+            <div class="prod-price">£68.00</div>
+          </div>
+          <div class="prod-card">
+            <div class="prod-img">
+              <svg viewBox="0 0 200 260" fill="none">
+                <rect width="200" height="260" fill="#EDE8E0" />
+                <defs>
+                  <linearGradient id="p2" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F5F0E8" stop-opacity=".95" />
+                    <stop offset="100%" stop-color="#C4A882" stop-opacity=".6" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="100" cy="150" rx="78" ry="24" fill="url(#p2)" stroke="#C4A882" stroke-width="1.2" />
+                <ellipse cx="100" cy="138" rx="78" ry="24" fill="url(#p2)" stroke="#C4A882" stroke-width="1" />
+                <ellipse cx="100" cy="138" rx="58" ry="17" fill="none" stroke="#C4A882" stroke-width=".5"
+                  stroke-dasharray="4,4" />
+                <ellipse cx="100" cy="138" rx="34" ry="10" fill="#E8E0D0" stroke="#C4A882" stroke-width=".5" />
+                <ellipse cx="100" cy="162" rx="73" ry="22" fill="#E0D8CC" stroke="#C4A882" stroke-width=".8"
+                  opacity=".8" />
+                <ellipse cx="100" cy="178" rx="68" ry="20" fill="#D8D0C4" stroke="#C4A882" stroke-width=".6"
+                  opacity=".6" />
+                <ellipse cx="76" cy="126" rx="20" ry="8" fill="white" opacity=".22" transform="rotate(-14 76 126)" />
+              </svg>
+              <div class="prod-action" data-id="2" data-name="Ivory Stoneware Set" data-price="124">Add to Bag</div>
+            </div>
+            <div class="prod-name">Ivory Stoneware Set</div>
+            <div class="prod-sub">Ceramic · Set of 4</div>
+            <div class="prod-price">£124.00</div>
+          </div>
+          <div class="prod-card">
+            <div class="prod-img">
+              <svg viewBox="0 0 200 260" fill="none">
+                <rect width="200" height="260" fill="#E8F0EC" />
+                <defs>
+                  <linearGradient id="p3" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#8FAE99" stop-opacity=".4" />
+                    <stop offset="60%" stop-color="#D4E4DA" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#8FAE99" stop-opacity=".3" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="100" cy="170" rx="68" ry="78" fill="url(#p3)" stroke="#8FAE99" stroke-width="1.2" />
+                <rect x="78" y="84" width="44" height="30" rx="10" fill="url(#p3)" stroke="#8FAE99" />
+                <ellipse cx="100" cy="84" rx="26" ry="7" fill="url(#p3)" stroke="#8FAE99" />
+                <ellipse cx="100" cy="170" rx="48" ry="55" fill="none" stroke="#8FAE99" stroke-width=".5"
+                  stroke-dasharray="6,4" />
+                <path d="M46 132 Q42 158 44 182" stroke="white" stroke-width="10" stroke-opacity=".25"
+                  stroke-linecap="round" />
+                <line x1="95" y1="82" x2="80" y2="50" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="100" y1="82" x2="100" y2="46" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="105" y1="82" x2="120" y2="52" stroke="#8FAE99" stroke-width="1.5" />
+                <circle cx="80" cy="46" r="8" fill="#D4A0A0" />
+                <circle cx="100" cy="42" r="9" fill="#C4A882" />
+                <circle cx="120" cy="48" r="8" fill="#D4A0A0" />
+              </svg>
+              <span class="prod-badge">Bestseller</span>
+              <div class="prod-action" data-id="3" data-name="Sage Globe Vase" data-price="92">Add to Bag</div>
+            </div>
+            <div class="prod-name">Sage Globe Vase</div>
+            <div class="prod-sub">Blown glass · 24cm</div>
+            <div class="prod-price">£92.00</div>
+          </div>
+          <div class="prod-card">
+            <div class="prod-img">
+              <svg viewBox="0 0 200 260" fill="none">
+                <rect width="200" height="260" fill="#F0EBE5" />
+                <defs>
+                  <linearGradient id="p4" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#D4A0A0" stop-opacity=".3" />
+                    <stop offset="50%" stop-color="#FAF8F4" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#D4A0A0" stop-opacity=".25" />
+                  </linearGradient>
+                </defs>
+                <rect x="54" y="58" width="54" height="182" rx="5" fill="url(#p4)" stroke="#D4A0A0"
+                  stroke-width="1.2" />
+                <ellipse cx="81" cy="58" rx="27" ry="7" fill="#FAF8F4" stroke="#D4A0A0" />
+                <ellipse cx="81" cy="240" rx="27" ry="7" fill="#D4A0A0" opacity=".35" />
+                <rect x="120" y="108" width="36" height="132" rx="4" fill="url(#p4)" stroke="#D4A0A0" stroke-width=".9"
+                  opacity=".8" />
+                <ellipse cx="138" cy="108" rx="18" ry="5" fill="#FAF8F4" stroke="#D4A0A0" opacity=".8" />
+                <rect x="61" y="66" width="7" height="120" rx="4" fill="white" opacity=".3" />
+                <line x1="81" y1="56" x2="66" y2="24" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="81" y1="56" x2="94" y2="20" stroke="#8FAE99" stroke-width="1.5" />
+                <circle cx="66" cy="20" r="8" fill="#C4A882" />
+                <circle cx="94" cy="16" r="9" fill="#D4A0A0" />
+              </svg>
+              <div class="prod-action" data-id="4" data-name="Blush Cylinder Duo" data-price="148">Add to Bag</div>
+            </div>
+            <div class="prod-name">Blush Cylinder Duo</div>
+            <div class="prod-sub">Crystal glass · Set of 2</div>
+            <div class="prod-price">£148.00</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lookbook -->
+      <div class="lookbook">
+        <div class="lb-visual">
+          <svg width="320" height="400" viewBox="0 0 320 400" fill="none">
+            <defs>
+              <linearGradient id="lb1" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#7DB5B5" stop-opacity=".5" />
+                <stop offset="50%" stop-color="#A8C5D4" stop-opacity=".85" />
+                <stop offset="100%" stop-color="#D4E4DA" stop-opacity=".4" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M128 90 Q108 90 98 115 L74 278 Q64 330 88 366 Q118 396 160 396 Q202 396 232 366 Q256 330 246 278 L222 115 Q212 90 192 90Z"
+              fill="url(#lb1)" stroke="#7DB5B5" stroke-width="1.5" />
+            <rect x="122" y="68" width="76" height="28" rx="10" fill="url(#lb1)" stroke="#7DB5B5" />
+            <ellipse cx="160" cy="68" rx="46" ry="10" fill="#D4E4DA" stroke="#7DB5B5" />
+            <path d="M106 140 Q98 200 100 272" stroke="white" stroke-width="16" stroke-opacity=".25"
+              stroke-linecap="round" />
+            <ellipse cx="160" cy="232" rx="82" ry="14" fill="none" stroke="#7DB5B5" stroke-width=".5"
+              stroke-dasharray="8,6" />
+            <line x1="152" y1="66" x2="130" y2="16" stroke="#8FAE99" stroke-width="2" />
+            <line x1="160" y1="64" x2="160" y2="10" stroke="#8FAE99" stroke-width="2" />
+            <line x1="168" y1="66" x2="190" y2="18" stroke="#8FAE99" stroke-width="2" />
+            <line x1="143" y1="68" x2="112" y2="30" stroke="#8FAE99" stroke-width="1.5" />
+            <line x1="177" y1="68" x2="208" y2="28" stroke="#8FAE99" stroke-width="1.5" />
+            <circle cx="130" cy="12" r="13" fill="#D4A0A0" opacity=".95" />
+            <circle cx="160" cy="6" r="14" fill="#C4A882" opacity=".9" />
+            <circle cx="190" cy="14" r="12" fill="#D4A0A0" opacity=".95" />
+            <circle cx="112" cy="24" r="10" fill="#8FAE99" opacity=".9" />
+            <circle cx="208" cy="22" r="11" fill="#7DB5B5" opacity=".9" />
+            <ellipse cx="66" cy="330" rx="52" ry="14" fill="white" opacity=".4" stroke="#C4A882"
+              transform="rotate(-14 66 330)" />
+            <ellipse cx="254" cy="340" rx="46" ry="13" fill="white" opacity=".4" stroke="#C4A882"
+              transform="rotate(10 254 340)" />
+          </svg>
+        </div>
+        <div class="lb-content">
+          <div class="sec-tag">Our Story</div>
+          <h2 class="sec-title">Beauty born<br>from <em>craft</em></h2>
+          <p>Every piece begins in small studios where artisans still shape glass by hand and fire ceramics in wood
+            kilns. We believe in the imperfection that makes each object singular.</p>
+          <p>Founded in 2018, Glazén bridges the gap between functional homeware and living sculpture.</p>
+          <a href="#" class="btn-clay" data-page="about"><span>Discover Our Story</span></a>
+        </div>
+      </div>
+
+      <!-- Testimonials -->
+      <section class="testi-section">
+        <div class="reveal">
+          <div class="sec-tag" style="justify-content:center">What People Say</div>
+          <h2 class="sec-title">Customer <em>Stories</em></h2>
+        </div>
+        <div class="testi-grid" style="margin-top:3rem">
+          <div class="testi-card reveal">
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-quote">"The azure vase arrived beautifully wrapped and looks absolutely stunning on my
+              mantelpiece. The glass quality is extraordinary — it catches light like nothing else."</div>
+            <div class="testi-name">Amara K. — London</div>
+          </div>
+          <div class="testi-card reveal reveal-d1">
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-quote">"I gifted the stoneware set for a wedding. They said it was the most beautiful
+              present they received. Every piece feels handmade and individual."</div>
+            <div class="testi-name">Sophie R. — Edinburgh</div>
+          </div>
+          <div class="testi-card reveal reveal-d2">
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-quote">"Third order and I keep coming back. The sage globe vase with dried eucalyptus in
+              my living room gets compliments every single time someone visits."</div>
+            <div class="testi-name">Lena M. — Dublin</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="nl">
+        <div class="reveal">
+          <div class="sec-tag" style="justify-content:center;margin-bottom:.8rem"><span
+              style="width:28px;height:1px;background:var(--clay);display:block"></span>Stay in Touch<span
+              style="width:28px;height:1px;background:var(--clay);display:block"></span></div>
+          <h2 class="sec-title">New arrivals & <em>quiet notes</em></h2>
+        </div>
+        <p class="reveal">Seasonal collections and early access to studio drops, in your inbox.</p>
+        <div class="email-form reveal">
+          <input type="email" placeholder="Your email address">
+          <button type="button">Subscribe →</button>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <div class="foot-brand">
+          <a href="#" class="logo" data-page="home">Glaz<span>én</span></a>
+          <p>Handcrafted glass and ceramic homeware, made with care and designed to last generations.</p>
+          <div class="foot-social">
+            <a href="#"><svg viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="rgba(232,224,208,.6)" />
+              </svg></a>
+            <a href="#"><svg viewBox="0 0 24 24">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg></a>
+            <a href="#"><svg viewBox="0 0 24 24">
+                <path
+                  d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+              </svg></a>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#" data-page="shop">Vases</a></li>
+            <li><a href="#" data-page="shop">Plates & Bowls</a></li>
+            <li><a href="#" data-page="shop">Glassware</a></li>
+            <li><a href="#" data-page="shop">Gift Sets</a></li>
+            <li><a href="#" data-page="shop">New Arrivals</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#" data-page="about">Our Story</a></li>
+            <li><a href="#" data-page="about">The Artisans</a></li>
+            <li><a href="#" data-page="about">Sustainability</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#" data-page="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Care Guide</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Gift Wrapping</a></li>
+            <li><a href="#" data-page="contact">Trade Enquiries</a></li>
+          </ul>
+        </div>
+      </footer>
+      <div class="foot-bottom">
+        <p>© 2025 Glazén. All rights reserved.</p>
+        <p>Crafted with care · London & Prague</p>
+      </div>
+    </div>
+
+    <!-- ======= SHOP PAGE ======= -->
+    <div class="page" id="page-shop">
+      <div class="shop-hero">
+        <div class="reveal">
+          <div class="sec-tag" style="justify-content:center">Our Range</div>
+          <h1>The <em style="font-style:italic;color:var(--clay)">Shop</em></h1>
+          <p>Every piece is handcrafted with intention. Browse our full collection of glass, ceramic, and crystal
+            homeware.</p>
+        </div>
+        <div class="filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">All Pieces</button>
+          <button class="filter-btn" data-filter="vases">Vases</button>
+          <button class="filter-btn" data-filter="plates">Plates & Bowls</button>
+          <button class="filter-btn" data-filter="glass">Glassware</button>
+          <button class="filter-btn" data-filter="sets">Gift Sets</button>
+        </div>
+      </div>
+      <section class="shop-grid-section">
+        <div class="shop-grid" id="shopGrid">
+          <!-- 6 products -->
+          <div class="shop-card" data-cat="vases">
+            <div class="prod-img">
+              <svg viewBox="0 0 200 260" fill="none">
+                <rect width="200" height="260" fill="#F5F0E8" />
+                <defs>
+                  <linearGradient id="s1" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#A8C5D4" stop-opacity=".5" />
+                    <stop offset="50%" stop-color="#D4E4DA" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#7DB5B5" stop-opacity=".4" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M80 60 Q68 60 63 74 L48 182 Q42 218 58 240 Q78 258 100 258 Q122 258 142 240 Q158 218 152 182 L137 74 Q132 60 120 60Z"
+                  fill="url(#s1)" stroke="#7DB5B5" stroke-width="1.2" />
+                <rect x="78" y="48" width="44" height="18" rx="6" fill="url(#s1)" stroke="#7DB5B5" />
+                <path d="M70 80 Q63 115 64 158" stroke="white" stroke-width="8" stroke-opacity=".28"
+                  stroke-linecap="round" />
+                <line x1="98" y1="46" x2="82" y2="14" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="100" y1="46" x2="100" y2="10" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="102" y1="46" x2="118" y2="16" stroke="#8FAE99" stroke-width="1.5" />
+                <circle cx="82" cy="10" r="9" fill="#D4A0A0" />
+                <circle cx="100" cy="6" r="8" fill="#C4A882" />
+                <circle cx="118" cy="12" r="9" fill="#8FAE99" />
+              </svg>
+              <span class="prod-badge">New</span>
+              <div class="prod-action" data-id="1" data-name="Azure Bloom Vase" data-price="68">Add to Bag</div>
+            </div>
+            <div class="prod-name">Azure Bloom Vase</div>
+            <div class="prod-sub">Hand-blown · 28cm</div>
+            <div class="prod-price">£68.00</div>
+          </div>
+          <div class="shop-card" data-cat="plates">
+            <div class="prod-img">
+              <svg viewBox="0 0 200 260" fill="none">
+                <rect width="200" height="260" fill="#EDE8E0" />
+                <defs>
+                  <linearGradient id="s2" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F5F0E8" stop-opacity=".95" />
+                    <stop offset="100%" stop-color="#C4A882" stop-opacity=".6" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="100" cy="150" rx="78" ry="24" fill="url(#s2)" stroke="#C4A882" stroke-width="1.2" />
+                <ellipse cx="100" cy="138" rx="78" ry="24" fill="url(#s2)" stroke="#C4A882" stroke-width="1" />
+                <ellipse cx="100" cy="138" rx="58" ry="17" fill="none" stroke="#C4A882" stroke-width=".5"
+                  stroke-dasharray="4,4" />
+                <ellipse cx="100" cy="138" rx="34" ry="10" fill="#E8E0D0" stroke="#C4A882" stroke-width=".5" />
+                <ellipse cx="100" cy="162" rx="73" ry="22" fill="#E0D8CC" stroke="#C4A882" stroke-width=".8"
+                  opacity=".8" />
+                <ellipse cx="100" cy="178" rx="68" ry="20" fill="#D8D0C4" stroke="#C4A882" stroke-width=".6"
+                  opacity=".6" />
+              </svg>
+              <div class="prod-action" data-id="2" data-name="Ivory Stoneware Set" data-price="124">Add to Bag</div>
+            </div>
+            <div class="prod-name">Ivory Stoneware Set</div>
+            <div class="prod-sub">Ceramic · Set of 4</div>
+            <div class="prod-price">£124.00</div>
+          </div>
+          <div class="shop-card" data-cat="vases">
+            <div class="prod-img">
+              <svg viewBox="0 0 200 260" fill="none">
+                <rect width="200" height="260" fill="#E8F0EC" />
+                <defs>
+                  <linearGradient id="s3" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#8FAE99" stop-opacity=".4" />
+                    <stop offset="60%" stop-color="#D4E4DA" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#8FAE99" stop-opacity=".3" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="100" cy="170" rx="68" ry="78" fill="url(#s3)" stroke="#8FAE99" stroke-width="1.2" />
+                <rect x="78" y="84" width="44" height="30" rx="10" fill="url(#s3)" stroke="#8FAE99" />
+                <ellipse cx="100" cy="84" rx="26" ry="7" fill="url(#s3)" stroke="#8FAE99" />
+                <path d="M46 132 Q42 158 44 182" stroke="white" stroke-width="10" stroke-opacity=".25"
+                  stroke-linecap="round" />
+                <line x1="95" y1="82" x2="80" y2="50" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="100" y1="82" x2="100" y2="46" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="105" y1="82" x2="120" y2="52" stroke="#8FAE99" stroke-width="1.5" />
+                <circle cx="80" cy="46" r="8" fill="#D4A0A0" />
+                <circle cx="100" cy="42" r="9" fill="#C4A882" />
+                <circle cx="120" cy="48" r="8" fill="#D4A0A0" />
+              </svg>
+              <span class="prod-badge">Bestseller</span>
+              <div class="prod-action" data-id="3" data-name="Sage Globe Vase" data-price="92">Add to Bag</div>
+            </div>
+            <div class="prod-name">Sage Globe Vase</div>
+            <div class="prod-sub">Blown glass · 24cm</div>
+            <div class="prod-price">£92.00</div>
+          </div>
+          <div class="shop-card" data-cat="glass">
+            <div class="prod-img">
+              <svg viewBox="0 0 200 260" fill="none">
+                <rect width="200" height="260" fill="#F0EBE5" />
+                <defs>
+                  <linearGradient id="s4" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#D4A0A0" stop-opacity=".3" />
+                    <stop offset="50%" stop-color="#FAF8F4" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#D4A0A0" stop-opacity=".25" />
+                  </linearGradient>
+                </defs>
+                <rect x="54" y="58" width="54" height="182" rx="5" fill="url(#s4)" stroke="#D4A0A0"
+                  stroke-width="1.2" />
+                <ellipse cx="81" cy="58" rx="27" ry="7" fill="#FAF8F4" stroke="#D4A0A0" />
+                <ellipse cx="81" cy="240" rx="27" ry="7" fill="#D4A0A0" opacity=".35" />
+                <rect x="120" y="108" width="36" height="132" rx="4" fill="url(#s4)" stroke="#D4A0A0" stroke-width=".9"
+                  opacity=".8" />
+                <ellipse cx="138" cy="108" rx="18" ry="5" fill="#FAF8F4" stroke="#D4A0A0" opacity=".8" />
+                <rect x="61" y="66" width="7" height="120" rx="4" fill="white" opacity=".3" />
+                <line x1="81" y1="56" x2="66" y2="24" stroke="#8FAE99" stroke-width="1.5" />
+                <line x1="81" y1="56" x2="94" y2="20" stroke="#8FAE99" stroke-width="1.5" />
+                <circle cx="66" cy="20" r="8" fill="#C4A882" />
+                <circle cx="94" cy="16" r="9" fill="#D4A0A0" />
+              </svg>
+              <div class="prod-action" data-id="4" data-name="Blush Cylinder Duo" data-price="148">Add to Bag</div>
+            </div>
+            <div class="prod-name">Blush Cylinder Duo</div>
+            <div class="prod-sub">Crystal glass · Set of 2</div>
+            <div class="prod-price">£148.00</div>
+          </div>
+          <div class="shop-card" data-cat="sets">
+            <div class="prod-img" style="background:#EAE5DD">
+              <svg viewBox="0 0 200 260" fill="none">
+                <rect width="200" height="260" fill="#EAE5DD" />
+                <defs>
+                  <linearGradient id="s5" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#C4A882" stop-opacity=".4" />
+                    <stop offset="50%" stop-color="#F5F0E8" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#C4A882" stop-opacity=".3" />
+                  </linearGradient>
+                </defs>
+                <rect x="30" y="100" width="140" height="120" rx="6" fill="#F5F0E8" stroke="#C4A882" stroke-width="1" />
+                <rect x="35" y="95" width="130" height="10" rx="3" fill="#E8E0D0" stroke="#C4A882" stroke-width=".8" />
+                <line x1="100" y1="95" x2="100" y2="100" stroke="#C4A882" stroke-width="1" />
+                <rect x="44" y="108" width="50" height="70" rx="4" fill="url(#s5)" stroke="#C4A882" stroke-width=".8" />
+                <ellipse cx="69" cy="108" rx="25" ry="6" fill="url(#s5)" stroke="#C4A882" />
+                <rect x="106" y="118" width="56" height="60" rx="4" fill="url(#s5)" stroke="#C4A882" stroke-width=".8"
+                  opacity=".8" />
+                <ellipse cx="134" cy="118" rx="28" ry="6" fill="url(#s5)" stroke="#C4A882" opacity=".8" />
+                <path d="M80 80 Q76 85 80 90" stroke="#D4A0A0" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M120 76 Q124 81 120 86" stroke="#D4A0A0" stroke-width="1.5" stroke-linecap="round" />
+                <ellipse cx="100" cy="68" rx="28" ry="8" fill="#D4A0A0" opacity=".5" /><text x="100" y="72"
+                  text-anchor="middle" font-size="8" fill="#8B7355" font-family="serif">Gift Set</text>
+              </svg>
+              <span class="prod-badge">Gift</span>
+              <div class="prod-action" data-id="5" data-name="Studio Gift Set" data-price="186">Add to Bag</div>
+            </div>
+            <div class="prod-name">Studio Gift Set</div>
+            <div class="prod-sub">Mixed · 3 pieces</div>
+            <div class="prod-price">£186.00</div>
+          </div>
+          <div class="shop-card" data-cat="plates">
+            <div class="prod-img" style="background:#EBE3D8">
+              <svg viewBox="0 0 200 260" fill="none">
+                <rect width="200" height="260" fill="#EBE3D8" />
+                <defs>
+                  <linearGradient id="s6" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FAF8F4" stop-opacity=".95" />
+                    <stop offset="100%" stop-color="#8FAE99" stop-opacity=".5" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="100" cy="140" rx="76" ry="76" fill="url(#s6)" stroke="#8FAE99" stroke-width="1.2" />
+                <ellipse cx="100" cy="140" rx="56" ry="56" fill="none" stroke="#8FAE99" stroke-width=".6"
+                  stroke-dasharray="5,4" />
+                <ellipse cx="100" cy="140" rx="32" ry="32" fill="#E8F0EC" stroke="#8FAE99" stroke-width=".5" />
+                <ellipse cx="80" cy="118" rx="18" ry="9" fill="white" opacity=".3" transform="rotate(-20 80 118)" />
+                <ellipse cx="100" cy="60" rx="76" ry="10" fill="none" stroke="#8FAE99" stroke-width=".4"
+                  stroke-dasharray="3,5" />
+              </svg>
+              <div class="prod-action" data-id="6" data-name="Sage Dinner Bowl" data-price="54">Add to Bag</div>
+            </div>
+            <div class="prod-name">Sage Dinner Bowl</div>
+            <div class="prod-sub">Stoneware · 28cm</div>
+            <div class="prod-price">£54.00</div>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <div class="foot-brand"><a href="#" class="logo" data-page="home">Glaz<span>én</span></a>
+          <p>Handcrafted glass and ceramic homeware, made with care and designed to last generations.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#" data-page="shop">Vases</a></li>
+            <li><a href="#" data-page="shop">Plates & Bowls</a></li>
+            <li><a href="#" data-page="shop">Glassware</a></li>
+            <li><a href="#" data-page="shop">Gift Sets</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#" data-page="about">Our Story</a></li>
+            <li><a href="#" data-page="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Care Guide</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </footer>
+      <div class="foot-bottom">
+        <p>© 2025 Glazén.</p>
+        <p>Crafted with care · London & Prague</p>
+      </div>
+    </div>
+
+    <!-- ======= COLLECTIONS PAGE ======= -->
+    <div class="page" id="page-collections">
+      <div class="coll-hero">
+        <div class="reveal">
+          <div class="sec-tag" style="justify-content:center;color:var(--clay)">Curated Edits</div>
+          <h1>Our <em style="font-style:italic">Collections</em></h1>
+          <p>Seasonal edits and thematic curations, built around beauty, function, and artisan craft.</p>
+        </div>
+      </div>
+      <div class="coll-mosaic">
+        <div class="coll-feature coll-item">
+          <svg width="100%" height="100%" viewBox="0 0 400 560" preserveAspectRatio="xMidYMid slice" fill="none"
+            style="position:absolute;inset:0">
+            <rect width="400" height="560" fill="#D4E4DA" />
+            <defs>
+              <linearGradient id="cf1" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#7DB5B5" stop-opacity=".5" />
+                <stop offset="55%" stop-color="#A8C5D4" stop-opacity=".9" />
+                <stop offset="100%" stop-color="#D4E4DA" stop-opacity=".4" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M160 120 Q132 120 120 152 L96 350 Q82 418 112 462 Q152 500 200 500 Q248 500 288 462 Q318 418 304 350 L280 152 Q268 120 240 120Z"
+              fill="url(#cf1)" stroke="#7DB5B5" stroke-width="2" />
+            <rect x="154" y="94" width="92" height="34" rx="12" fill="url(#cf1)" stroke="#7DB5B5" stroke-width="1.5" />
+            <path d="M128 175 Q116 238 118 320" stroke="white" stroke-width="18" stroke-opacity=".2"
+              stroke-linecap="round" />
+            <line x1="196" y1="92" x2="168" y2="28" stroke="#8FAE99" stroke-width="2.5" />
+            <line x1="200" y1="90" x2="200" y2="20" stroke="#8FAE99" stroke-width="2.5" />
+            <line x1="204" y1="92" x2="232" y2="30" stroke="#8FAE99" stroke-width="2.5" />
+            <circle cx="168" cy="22" r="16" fill="#D4A0A0" opacity=".95" />
+            <circle cx="200" cy="14" r="17" fill="#C4A882" opacity=".9" />
+            <circle cx="232" cy="24" r="15" fill="#8FAE99" opacity=".95" />
+          </svg>
+          <div class="coll-label">
+            <h3>Spring Garden</h3><span>12 pieces · New Season</span>
+          </div>
+        </div>
+        <div class="coll-sm coll-item">
+          <svg width="100%" height="100%" viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" fill="none"
+            style="position:absolute;inset:0">
+            <rect width="300" height="260" fill="#EDE8E0" />
+            <defs>
+              <linearGradient id="cf2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#F5F0E8" stop-opacity=".95" />
+                <stop offset="100%" stop-color="#C4A882" stop-opacity=".6" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="150" cy="155" rx="110" ry="33" fill="url(#cf2)" stroke="#C4A882" stroke-width="1.4" />
+            <ellipse cx="150" cy="138" rx="110" ry="33" fill="url(#cf2)" stroke="#C4A882" stroke-width="1.2" />
+            <ellipse cx="150" cy="138" rx="82" ry="23" fill="none" stroke="#C4A882" stroke-width=".7"
+              stroke-dasharray="5,4" />
+            <ellipse cx="150" cy="138" rx="48" ry="13" fill="#E8E0D0" stroke="#C4A882" stroke-width=".5" />
+            <ellipse cx="150" cy="175" rx="104" ry="30" fill="#E0D8CC" stroke="#C4A882" stroke-width=".9"
+              opacity=".8" />
+          </svg>
+          <div class="coll-label">
+            <h3>Earth Table</h3><span>8 pieces · Ceramic</span>
+          </div>
+        </div>
+        <div class="coll-sm coll-item">
+          <svg width="100%" height="100%" viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" fill="none"
+            style="position:absolute;inset:0">
+            <rect width="300" height="260" fill="#F0EBE5" />
+            <defs>
+              <linearGradient id="cf3" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#D4A0A0" stop-opacity=".3" />
+                <stop offset="50%" stop-color="#FAF8F4" stop-opacity=".9" />
+                <stop offset="100%" stop-color="#D4A0A0" stop-opacity=".25" />
+              </linearGradient>
+            </defs>
+            <rect x="72" y="42" width="70" height="200" rx="6" fill="url(#cf3)" stroke="#D4A0A0" stroke-width="1.2" />
+            <ellipse cx="107" cy="42" rx="35" ry="9" fill="#FAF8F4" stroke="#D4A0A0" />
+            <rect x="155" y="90" width="56" height="152" rx="5" fill="url(#cf3)" stroke="#D4A0A0" stroke-width=".9"
+              opacity=".8" />
+            <ellipse cx="183" cy="90" rx="28" ry="7" fill="#FAF8F4" stroke="#D4A0A0" opacity=".8" />
+            <rect x="80" y="52" width="9" height="130" rx="5" fill="white" opacity=".3" />
+          </svg>
+          <div class="coll-label">
+            <h3>Crystal Clear</h3><span>15 pieces · Glass</span>
+          </div>
+        </div>
+      </div>
+      <div class="seasonal-grid">
+        <div class="seasonal-card reveal">
+          <div>
+            <h3>The <em>Gift</em> Edit</h3>
+            <p>Beautifully curated gift sets, ready to wrap and delight. For every occasion, every budget.</p>
+            <a href="#" class="btn-dark" data-page="shop"><span>Shop Gifts</span></a>
+          </div>
+          <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+            <rect x="20" y="80" width="120" height="65" rx="5" fill="#F5F0E8" stroke="#C4A882" />
+            <rect x="25" y="75" width="110" height="12" rx="3" fill="#E8E0D0" stroke="#C4A882" stroke-width=".8" />
+            <line x1="80" y1="75" x2="80" y2="80" stroke="#C4A882" />
+            <rect x="32" y="88" width="44" height="40" rx="3" fill="rgba(164,168,153,.4)" stroke="#C4A882"
+              stroke-width=".8" />
+            <ellipse cx="54" cy="88" rx="22" ry="5" fill="rgba(164,168,153,.4)" stroke="#C4A882" />
+            <rect x="84" y="95" width="48" height="33" rx="3" fill="rgba(196,168,130,.3)" stroke="#C4A882"
+              stroke-width=".8" />
+            <ellipse cx="108" cy="95" rx="24" ry="5" fill="rgba(196,168,130,.3)" stroke="#C4A882" />
+            <path d="M68 62 Q64 67 68 72" stroke="#D4A0A0" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M92 58 Q96 63 92 68" stroke="#D4A0A0" stroke-width="1.5" stroke-linecap="round" />
+            <ellipse cx="80" cy="50" rx="24" ry="7" fill="#D4A0A0" opacity=".5" />
+          </svg>
+        </div>
+        <div class="seasonal-card reveal reveal-d1">
+          <div>
+            <h3>Dried <em>Botanicals</em></h3>
+            <p>Our vase collection photographed with dried botanicals, eucalyptus, and wild grasses.</p>
+            <a href="#" class="btn-dark" data-page="shop"><span>Shop Vases</span></a>
+          </div>
+          <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+            <defs>
+              <linearGradient id="sc2" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#8FAE99" stop-opacity=".4" />
+                <stop offset="60%" stop-color="#D4E4DA" stop-opacity=".9" />
+                <stop offset="100%" stop-color="#8FAE99" stop-opacity=".3" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="80" cy="110" rx="52" ry="42" fill="url(#sc2)" stroke="#8FAE99" stroke-width="1" />
+            <rect x="62" y="66" width="36" height="22" rx="7" fill="url(#sc2)" stroke="#8FAE99" />
+            <ellipse cx="80" cy="66" rx="20" ry="5" fill="url(#sc2)" stroke="#8FAE99" />
+            <line x1="76" y1="64" x2="62" y2="38" stroke="#8FAE99" stroke-width="1.5" />
+            <line x1="80" y1="64" x2="80" y2="34" stroke="#8FAE99" stroke-width="1.5" />
+            <line x1="84" y1="64" x2="98" y2="40" stroke="#8FAE99" stroke-width="1.5" />
+            <circle cx="62" cy="34" r="8" fill="#D4A0A0" opacity=".9" />
+            <circle cx="80" cy="30" r="9" fill="#C4A882" opacity=".9" />
+            <circle cx="98" cy="36" r="8" fill="#D4A0A0" opacity=".9" />
+          </svg>
+        </div>
+      </div>
+      <footer>
+        <div class="foot-brand"><a href="#" class="logo" data-page="home">Glaz<span>én</span></a>
+          <p>Handcrafted glass and ceramic homeware, made with care and designed to last generations.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#" data-page="shop">All Products</a></li>
+            <li><a href="#" data-page="collections">Collections</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#" data-page="about">Our Story</a></li>
+            <li><a href="#" data-page="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </footer>
+      <div class="foot-bottom">
+        <p>© 2025 Glazén.</p>
+        <p>Crafted with care · London & Prague</p>
+      </div>
+    </div>
+
+    <!-- ======= ABOUT PAGE ======= -->
+    <div class="page" id="page-about">
+      <div class="about-hero">
+        <div class="about-left">
+          <div class="sec-tag" style="color:var(--clay)">Est. 2018</div>
+          <h1>Made by<br><em>hand</em>, made<br>to last</h1>
+          <p>We are a small, independent studio bringing together Europe's finest glass blowers and ceramic artists to
+            create objects worthy of a lifetime of daily use.</p>
+        </div>
+        <div class="about-right">
+          <svg width="340" height="420" viewBox="0 0 340 420" fill="none">
+            <defs>
+              <linearGradient id="ab1" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#7DB5B5" stop-opacity=".5" />
+                <stop offset="50%" stop-color="#A8C5D4" stop-opacity=".9" />
+                <stop offset="100%" stop-color="#D4E4DA" stop-opacity=".4" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M140 100 Q116 100 104 132 L78 298 Q66 360 94 400 Q128 428 170 428 Q212 428 246 400 Q274 360 262 298 L236 132 Q224 100 200 100Z"
+              fill="url(#ab1)" stroke="#7DB5B5" stroke-width="1.8" />
+            <rect x="132" y="76" width="76" height="30" rx="11" fill="url(#ab1)" stroke="#7DB5B5" stroke-width="1.4" />
+            <ellipse cx="170" cy="76" rx="44" ry="10" fill="#D4E4DA" stroke="#7DB5B5" />
+            <path d="M112 152 Q102 212 104 290" stroke="white" stroke-width="16" stroke-opacity=".2"
+              stroke-linecap="round" />
+            <line x1="164" y1="74" x2="142" y2="24" stroke="#8FAE99" stroke-width="2.2" />
+            <line x1="170" y1="72" x2="170" y2="16" stroke="#8FAE99" stroke-width="2.2" />
+            <line x1="176" y1="74" x2="198" y2="26" stroke="#8FAE99" stroke-width="2.2" />
+            <circle cx="142" cy="18" r="14" fill="#D4A0A0" opacity=".95" />
+            <circle cx="170" cy="10" r="15" fill="#C4A882" opacity=".9" />
+            <circle cx="198" cy="20" r="13" fill="#8FAE99" opacity=".95" />
+            <ellipse cx="94" cy="380" rx="62" ry="16" fill="rgba(255,255,255,.3)" stroke="#C4A882"
+              transform="rotate(-10 94 380)" />
+            <ellipse cx="248" cy="390" rx="56" ry="14" fill="rgba(255,255,255,.3)" stroke="#C4A882"
+              transform="rotate(8 248 390)" />
+          </svg>
+        </div>
+      </div>
+      <div class="about-values">
+        <div class="value-item reveal">
+          <div class="value-num">01</div>
+          <h3>Artisan First</h3>
+          <p>Every object is made by hand in small independent workshops. We visit each studio annually to ensure
+            quality and fair partnerships.</p>
+        </div>
+        <div class="value-item reveal reveal-d1">
+          <div class="value-num">02</div>
+          <h3>Lasting Beauty</h3>
+          <p>We design for longevity, not trend cycles. Our pieces are made to be passed down and grow more beautiful
+            with use and time.</p>
+        </div>
+        <div class="value-item reveal reveal-d2">
+          <div class="value-num">03</div>
+          <h3>Sustainable Materials</h3>
+          <p>Recycled glass, responsibly sourced clay, and non-toxic glazes. We audit our supply chain every year for
+            environmental impact.</p>
+        </div>
+        <div class="value-item reveal reveal-d3">
+          <div class="value-num">04</div>
+          <h3>Slow Commerce</h3>
+          <p>We release small collections twice a year rather than chasing constant newness. Quality over quantity,
+            always.</p>
+        </div>
+      </div>
+      <section class="team-section">
+        <div class="reveal">
+          <div class="sec-tag">The People</div>
+          <h2 class="sec-title">Meet the <em>Team</em></h2>
+        </div>
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <div class="team-img">
+              <svg width="100%" height="100%" viewBox="0 0 240 300" fill="none"
+                style="position:absolute;inset:0;width:100%;height:100%">
+                <rect width="240" height="300" fill="#D4E4DA" />
+                <ellipse cx="120" cy="100" rx="50" ry="55" fill="#A8C5D4" opacity=".6" />
+                <ellipse cx="120" cy="100" rx="35" ry="38" fill="#8FAE99" opacity=".5" />
+                <ellipse cx="120" cy="270" rx="90" ry="60" fill="#8FAE99" opacity=".4" />
+                <ellipse cx="105" cy="85" rx="14" ry="18" fill="white" opacity=".15" transform="rotate(-20 105 85)" />
+              </svg>
+            </div>
+            <div class="team-name">Clara Voss</div>
+            <div class="team-role">Founder & Creative Director</div>
+          </div>
+          <div class="team-card reveal reveal-d1">
+            <div class="team-img">
+              <svg width="100%" height="100%" viewBox="0 0 240 300" fill="none"
+                style="position:absolute;inset:0;width:100%;height:100%">
+                <rect width="240" height="300" fill="#F0EBE5" />
+                <ellipse cx="120" cy="100" rx="50" ry="55" fill="#D4A0A0" opacity=".6" />
+                <ellipse cx="120" cy="100" rx="35" ry="38" fill="#C4A882" opacity=".5" />
+                <ellipse cx="120" cy="270" rx="90" ry="60" fill="#C4A882" opacity=".35" />
+                <ellipse cx="105" cy="85" rx="14" ry="18" fill="white" opacity=".15" transform="rotate(-20 105 85)" />
+              </svg>
+            </div>
+            <div class="team-name">Tomáš Bureš</div>
+            <div class="team-role">Head of Craft & Production</div>
+          </div>
+          <div class="team-card reveal reveal-d2">
+            <div class="team-img">
+              <svg width="100%" height="100%" viewBox="0 0 240 300" fill="none"
+                style="position:absolute;inset:0;width:100%;height:100%">
+                <rect width="240" height="300" fill="#EAE5DD" />
+                <ellipse cx="120" cy="100" rx="50" ry="55" fill="#7DB5B5" opacity=".5" />
+                <ellipse cx="120" cy="100" rx="35" ry="38" fill="#A8C5D4" opacity=".5" />
+                <ellipse cx="120" cy="270" rx="90" ry="60" fill="#7DB5B5" opacity=".35" />
+                <ellipse cx="105" cy="85" rx="14" ry="18" fill="white" opacity=".15" transform="rotate(-20 105 85)" />
+              </svg>
+            </div>
+            <div class="team-name">Nadia Osei</div>
+            <div class="team-role">Brand & Partnerships</div>
+          </div>
+        </div>
+      </section>
+      <section class="process-section">
+        <div class="reveal">
+          <div class="sec-tag">How We Work</div>
+          <h2 class="sec-title">From Studio <em>to Home</em></h2>
+        </div>
+        <div class="process-steps">
+          <div class="step reveal">
+            <div class="step-num">01</div>
+            <h4>Design</h4>
+            <p>Each season begins with a mood and material. We sketch by hand, working closely with our artisan
+              partners.</p>
+          </div>
+          <div class="step reveal reveal-d1">
+            <div class="step-num">02</div>
+            <h4>Craft</h4>
+            <p>Pieces are individually shaped in small European workshops — blown, thrown, and fired in ways unchanged
+              for centuries.</p>
+          </div>
+          <div class="step reveal reveal-d2">
+            <div class="step-num">03</div>
+            <h4>Quality</h4>
+            <p>Every single piece is hand-inspected before it leaves the studio. Imperfect pieces are returned to the
+              artisan, never sold.</p>
+          </div>
+          <div class="step reveal reveal-d3">
+            <div class="step-num">04</div>
+            <h4>Delivery</h4>
+            <p>Packed in recycled kraft and tissue, sent with a handwritten card. Arriving at your door ready to be
+              loved.</p>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <div class="foot-brand"><a href="#" class="logo" data-page="home">Glaz<span>én</span></a>
+          <p>Handcrafted glass and ceramic homeware, made with care and designed to last generations.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#" data-page="shop">All Products</a></li>
+            <li><a href="#" data-page="collections">Collections</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#" data-page="about">Our Story</a></li>
+            <li><a href="#" data-page="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </footer>
+      <div class="foot-bottom">
+        <p>© 2025 Glazén.</p>
+        <p>Crafted with care · London & Prague</p>
+      </div>
+    </div>
+
+    <!-- ======= CONTACT PAGE ======= -->
+    <div class="page" id="page-contact">
+      <div class="contact-wrap">
+        <div class="contact-left">
+          <div class="sec-tag" style="color:var(--clay)">Get in Touch</div>
+          <h1>We'd love to<br><em>hear</em> from<br>you</h1>
+          <p>Whether you're curious about a piece, have a trade enquiry, or just want to share how our work looks in
+            your home.</p>
+          <div class="contact-detail">
+            <div class="cd-item">
+              <div class="cd-icon"><svg viewBox="0 0 24 24">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg></div>
+              <div class="cd-text">
+                <p>Visit</p>
+                <p>14 Pottery Lane, London W11 4LZ</p>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon"><svg viewBox="0 0 24 24">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg></div>
+              <div class="cd-text">
+                <p>Email</p>
+                <p>hello@glazen.co.uk</p>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon"><svg viewBox="0 0 24 24">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5 19.79 19.79 0 0 1 1.61 4.93 2 2 0 0 1 3.6 2.73h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.09a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 17.5z" />
+                </svg></div>
+              <div class="cd-text">
+                <p>Phone</p>
+                <p>+44 20 7946 0321</p>
+              </div>
+            </div>
+          </div>
+          <div
+            style="font-size:.75rem;font-weight:300;color:rgba(232,224,208,.45);letter-spacing:.05em;line-height:1.9">
+            Monday – Friday: 9am – 6pm<br>
+            Saturday: 10am – 4pm<br>
+            Sunday: Closed
+          </div>
+        </div>
+        <div class="contact-right">
+          <h2>Send a <em style="font-style:italic;color:var(--clay)">Message</em></h2>
+          <div class="form-row">
+            <div class="form-group"><label>First Name</label><input type="text" placeholder="Clara"></div>
+            <div class="form-group"><label>Last Name</label><input type="text" placeholder="Voss"></div>
+          </div>
+          <div class="form-group"><label>Email Address</label><input type="email" placeholder="hello@email.com"></div>
+          <div class="form-group"><label>Subject</label>
+            <select>
+              <option>Product Enquiry</option>
+              <option>Trade & Wholesale</option>
+              <option>Press & Collaborations</option>
+              <option>Order Support</option>
+              <option>General Question</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message</label><textarea
+              placeholder="Tell us what's on your mind..."></textarea></div>
+          <button class="btn-dark" style="width:100%;text-align:center;display:block;margin-top:.5rem"><span>Send
+              Message →</span></button>
+        </div>
+      </div>
+      <div style="background:var(--cream);padding:5rem;text-align:center">
+        <div class="sec-tag" style="justify-content:center;margin-bottom:1rem">Follow Our Studio</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;margin-bottom:.8rem">
+          @glazen.studio</h3>
+        <p style="font-size:.85rem;font-weight:300;color:var(--smoke)">A visual journal of craft, light, and living
+          beautifully.</p>
+      </div>
+      <footer>
+        <div class="foot-brand"><a href="#" class="logo" data-page="home">Glaz<span>én</span></a>
+          <p>Handcrafted glass and ceramic homeware, made with care and designed to last generations.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#" data-page="shop">All Products</a></li>
+            <li><a href="#" data-page="collections">Collections</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#" data-page="about">Our Story</a></li>
+            <li><a href="#" data-page="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </footer>
+      <div class="foot-bottom">
+        <p>© 2025 Glazén.</p>
+        <p>Crafted with care · London & Prague</p>
+      </div>
+    </div>
+
+  </div><!-- end page-wrap -->
+
+  <script>
+    // Loader
+    window.addEventListener('load', () => {
+      setTimeout(() => document.getElementById('loader').classList.add('hidden'), 1000);
+    });
+
+    // Cursor
+    const cur = document.getElementById('cur');
+    const curR = document.getElementById('curR');
+    document.addEventListener('mousemove', e => {
+      cur.style.left = e.clientX + 'px'; cur.style.top = e.clientY + 'px';
+      curR.style.left = e.clientX + 'px'; curR.style.top = e.clientY + 'px';
+    });
+    document.addEventListener('mouseover', e => {
+      const el = e.target.closest('a,button,.cat-card,.prod-card,.shop-card,.seasonal-card,.filter-btn,.prod-action,.cat-btn');
+      if (el) { cur.classList.add('h'); curR.classList.add('h') }
+      else { cur.classList.remove('h'); curR.classList.remove('h') }
+    });
+
+    // Nav scroll
+    window.addEventListener('scroll', () => {
+      document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Cart state
+    let cart = [];
+
+    function updateCartBadge() {
+      const total = cart.reduce((s, i) => s + i.qty, 0);
+      const badge = document.getElementById('cartBadge');
+      badge.textContent = total;
+      badge.classList.toggle('show', total > 0);
+    }
+
+    function updateCartUI() {
+      const body = document.getElementById('cartBody');
+      const footer = document.getElementById('cartFooter');
+      if (!cart.length) {
+        body.innerHTML = `<div class="cart-empty"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><h4>Your bag is empty</h4><p>Add something beautiful to your home</p></div>`;
+        footer.style.display = 'none'; return;
+      }
+      footer.style.display = 'block';
+      body.innerHTML = cart.map(item => `
+    <div class="cart-item" data-id="${item.id}">
+      <div class="cart-item-img">
+        <svg width="50" height="50" viewBox="0 0 50 50" fill="none">
+          <ellipse cx="25" cy="32" rx="18" ry="12" fill="rgba(143,174,153,.5)" stroke="#8FAE99" stroke-width="1"/>
+          <rect x="17" y="18" width="16" height="18" rx="3" fill="rgba(143,174,153,.4)" stroke="#8FAE99" stroke-width="1"/>
+          <ellipse cx="25" cy="18" rx="8" ry="3" fill="rgba(143,174,153,.5)" stroke="#8FAE99"/>
+        </svg>
+      </div>
+      <div>
+        <div class="cart-item-name">${item.name}</div>
+        <div class="cart-item-sub">Handcrafted piece</div>
+        <div class="cart-item-price">£${item.price.toFixed(2)}</div>
+        <div class="qty-ctrl">
+          <button class="qty-btn" onclick="changeQty(${item.id},-1)">−</button>
+          <span class="qty-num">${item.qty}</span>
+          <button class="qty-btn" onclick="changeQty(${item.id},1)">+</button>
+          <button class="remove-btn" onclick="removeItem(${item.id})" style="margin-left:.8rem">Remove</button>
+        </div>
+      </div>
+      <div class="cart-item-price">£${(item.price * item.qty).toFixed(2)}</div>
+    </div>`).join('');
+      const total = cart.reduce((s, i) => s + (i.price * i.qty), 0);
+      document.getElementById('cartTotal').textContent = '£' + total.toFixed(2);
+    }
+
+    function changeQty(id, delta) {
+      const item = cart.find(i => i.id == id);
+      if (item) { item.qty += delta; if (item.qty <= 0) cart = cart.filter(i => i.id != id); }
+      updateCartBadge(); updateCartUI();
+    }
+    function removeItem(id) { cart = cart.filter(i => i.id != id); updateCartBadge(); updateCartUI(); }
+
+    // Add to cart
+    document.addEventListener('click', e => {
+      const action = e.target.closest('.prod-action');
+      if (!action) return;
+      const id = parseInt(action.dataset.id), name = action.dataset.name, price = parseFloat(action.dataset.price);
+      const existing = cart.find(i => i.id === id);
+      if (existing) existing.qty++;
+      else cart.push({ id, name, price, qty: 1 });
+      updateCartBadge(); updateCartUI();
+      // Flash animation
+      action.textContent = '✓ Added';
+      action.style.background = 'var(--clay)';
+      setTimeout(() => { action.textContent = 'Add to Bag'; action.style.background = '' }, 1200);
+      openCart();
+    });
+
+    // Cart toggle
+    function openCart() { document.getElementById('cartSidebar').classList.add('open'); document.getElementById('cartOverlay').classList.add('open'); }
+    document.getElementById('cartBtn').addEventListener('click', openCart);
+    document.getElementById('cartClose').addEventListener('click', closeCart);
+    document.getElementById('cartOverlay').addEventListener('click', closeCart);
+    document.getElementById('continueShopping').addEventListener('click', closeCart);
+    function closeCart() { document.getElementById('cartSidebar').classList.remove('open'); document.getElementById('cartOverlay').classList.remove('open'); }
+
+    // Filter
+    document.addEventListener('click', e => {
+      const btn = e.target.closest('.filter-btn');
+      if (!btn) return;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      document.querySelectorAll('.shop-card').forEach(card => {
+        const show = filter === 'all' || card.dataset.cat === filter;
+        card.style.display = show ? '' : 'none';
+      });
+    });
+
+    // Page routing
+    function navigateTo(page) {
+      const wrap = document.getElementById('page-wrap');
+      wrap.classList.add('out');
+      setTimeout(() => {
+        document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+        document.querySelector('#page-' + page).classList.add('active');
+        document.querySelectorAll('.nav-links a').forEach(a => {
+          a.classList.toggle('active', a.dataset.page === page);
+        });
+        wrap.classList.remove('out');
+        window.scrollTo(0, 0);
+        // trigger reveals for new page
+        observeAll();
+      }, 350);
+    }
+
+    document.addEventListener('click', e => {
+      const a = e.target.closest('[data-page]');
+      if (!a || a.classList.contains('nav-icon')) return;
+      e.preventDefault();
+      navigateTo(a.dataset.page);
+    });
+
+    // Scroll reveal observer
+    function observeAll() {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('vis'); } });
+      }, { threshold: .12 });
+      document.querySelectorAll('.reveal,.prod-card,.shop-card,.testi-card,.value-item,.team-card,.step,.feature-item').forEach(el => {
+        el.classList.remove('vis'); io.observe(el);
+      });
+    }
+    observeAll();
+
+    // Parallax on hero visual
+    document.addEventListener('mousemove', e => {
+      const xp = (e.clientX / window.innerWidth - .5) * 18;
+      const yp = (e.clientY / window.innerHeight - .5) * 12;
+      document.querySelectorAll('.gi').forEach((el, i) => {
+        const d = (i + 1) * .4;
+        el.style.transform = `translate(${xp * d}px,${yp * d}px)`;
+      });
+    });
+  </script>
+</body>
+
+</html>
